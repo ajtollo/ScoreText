@@ -6,7 +6,7 @@ Numbers that run smoothly to their new value and land with a slam, plus eight an
 
 The demo is a pinball score board.
 
-**[See it moving and read the guide](https://claude.ai/artifact/SzBFzU7QzjyhRjT73rabr7#score-text)**
+**[See it moving and read the guide](https://khesir-tech-art-packs.vercel.app/#score-text)**
 
 ## Looks
 
