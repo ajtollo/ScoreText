@@ -1,0 +1,1 @@
+{ "name": "ScoreText.Editor", "references": ["ScoreText", "ScoreText.Demo", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"], "includePlatforms": ["Editor"] }
